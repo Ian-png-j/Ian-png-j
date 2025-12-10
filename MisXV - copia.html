@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página estilo hoja</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+             background-color: white;
+           /* background: url('flores-azules-.avif') no-repeat center center fixed;*/ /* Fondo general */
+           /* background-size: cover;*/
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .hoja {
+             background: url('flores-azules-.avif') no-repeat center center fixed;
+             background-attachment: fixed;
+             background-size: 100%;
+            /*background-color: white;*/ /* Color de la hoja */
+            width: 800px; /* Ancho tipo hoja */
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3); /* Sombra para efecto flotante */
+            text-align: center;
+            border-radius: 10px;
+        }
+        .logo img {
+            width: 150px;
+        }
+        h1 {
+            margin-top: 20px;
+            font-size: 2.5em;
+        }
+        h2 {
+            margin-top: 10px;
+            font-size: 1.5em;
+            font-weight: normal;
+            color: #555;
+        }
+        h3 {
+            margin-top: 10px;
+            font-size: 1.3em;
+            font-weight: italic;
+            color: #555;
+         }
+        .imagen-link {
+            margin-top: 30px;
+        }
+        .texto {
+            margin-top: 15px;
+            font-size: 1.1em;
+            color: #00000;
+        }
+    </style>
+</head>
+<body>
+    <div class="hoja">
+        <!-- Logotipo -->
+        <div class="logo">
+            <img src="ccc.webp" alt="Logotipo" width="100">
+        </div>
+
+        <!-- Título y subtítulo -->
+        <h1> <font color=#1a237e> MIS XV AÑOS </font color> </h1>
+        <h2> <font color=#00000> Sugey Monserrat Magaña Melchor </font color></h2>
+        <h3> Lunes 22 - Diciembre - 2025 </h3>
+        <!-- Imagen con enlace -->
+        <div class="imagen-link">
+            <a href="invQuince.html">
+                <img src="sobre.jpg" alt="Imagen con enlace" width="300">
+            </a>
+        </div>
+
+        <!-- Texto debajo de la imagen -->
+        <div class="texto">
+            <p>Haz clic en la imagen para abrir la invitación.</p>
+        </div>
+    </div>
+</body>
+</html>

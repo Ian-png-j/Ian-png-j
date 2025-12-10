@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página Especial</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+             background-color: white;
+           /* background: url('fondo.jpg') no-repeat center center fixed;*/
+            /*background-size: cover;*/
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+        .hoja {
+             background: url('flores-azules-.avif') no-repeat center center fixed;
+             background-attachment: fixed;
+             background-size: 100%;
+           /* background-color: white;*/
+            width: 800px;
+            padding: 40px;
+            margin: 40px 0;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+            border-radius: 10px;
+            text-align: center;
+        }
+        .seccion {
+            margin: 40px 0;
+        }
+        h1, h2, h3 {
+            margin: 10px 0;
+        }
+        p {
+            margin: 10px 0;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        button {
+            padding: 10px 20px;
+            margin-top: 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .countdown {
+            font-size: 1.5em;
+            margin-top: 20px;
+            color: #333;
+        }
+        i {
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="hoja">
+        <!-- Foto principal -->
+        <div class="seccion">
+            <img src="tnt.jpg" alt="Foto principal"  width="600">
+            <p>"Hay momentos inolvidables que<br> se atesoran en el corazón para siempre,<br> por esa razón quiero que compartas<br> conmigo éste día tan especial."</p>
+        </div>
+
+        <!-- Logotipo centrado -->
+        <div class="seccion">
+            <img src="ccc.webp" alt="Logotipo" width="130">
+            <h1><FONT COLOR=#1a237e>MIS XV AÑOS</FONT COLOR></h1>
+            <h2>Sugey Monserrat Magaña Melchor</h2>
+        </div>
+
+        <!-- Canción -->
+        <div class="seccion">
+            <audio controls>
+                <source src="Audio de WhatsApp 2025-12-09 a las 00.18.12_32655490.mp3" type="audio/mpeg">
+                Tu navegador no soporta audio.
+            </audio>
+        </div>
+
+        <!-- Texto y subtítulo -->
+        <div class="seccion">
+            <p>Con la bendicón de Dios y el amor de<br> mis padres, te invito a celebrar con<br> alegria este momento tan especial:</p>
+            <h3><font color=#1a237e>MIS XV AÑOS</font color></h3>
+        </div>
+
+        <!-- Fecha -->
+        <div class="seccion">
+            <h3><font color=#1a237e>Fecha Especial</font color></h3>
+            <p>Diciembre 22, Lunes, 2025</p>
+        </div>
+
+        <!-- Cuenta regresiva -->
+        <div class="seccion">
+            <h3><FONT COLOR=#1a237e>FALTAN</FONT COLOR></h3>
+            <div id="countdown" class="countdown"></div>
+        </div>
+
+        <!-- Dos imágenes -->
+        <div class="seccion">
+            <img src="XV1.jpg" alt="Imagen 1"  width="400">
+            <img src="XV2.jpg" alt="Imagen 2"  width="400">
+        </div>
+
+        <!-- Logotipo + botón ubicación -->
+        <div class="seccion">
+            <img src="IGLE.jpg" alt="Logotipo" width="120">
+            <h3><FONT COLOR=#1a237e>MISA</FONT COLOR></h3>
+            <p>En la basílica de nuestra señora de la Salud.<br><br>A la 1:00 pm</p>
+            <button onclick="alert('Gral. Benigno Serrato S/N, Centro, 61600 Pátzcuaro, Mich.')">Ver ubicación</button>
+        </div>
+
+        <!-- Otro logotipo + botón -->
+        <div class="seccion">
+            <img src="COPI.jpg" alt="Logotipo" width="120">
+            <h3><FONT COLOR=#1a237e>RECLICIÓN</FONT COLOR></h3>
+            <p>Recepción : Salón Juhriata.<br><br>Hora:3:00 pm</p>
+            <button onclick="alert('https://maps.app.goo.gl/ozGtKyidzb39wtq19')">Ver ubicación</button>
+        </div>
+
+        <!-- Lista -->
+        <div class="seccion">
+            <h3><FONT COLOR=#1a237e>Padrinos:</FONT COLOR></h3>
+            <ul style="text-align:left; display:inline-block;">
+                <li>Carolina Díaz Juárez</li>
+                <li>Esaú Melchor Delgado</li>
+               
+            </ul>
+        </div>
+ 
+        <div class="seccion">
+            <h3><FONT COLOR=#1a237e>Mamá:</FONT COLOR></h3>
+            <ul style="text-align:left; display:inline-block;">
+                <li>Marcedalia Melchor Delgado</li>
+                
+               
+            </ul>
+        </div>
+
+
+        <!-- Foto -->
+        <div class="seccion">
+            <img src="tnt.jpg" alt="Foto extra" width="600">
+        </div>
+
+        <!-- Código de vestimenta -->
+        <div class="seccion">
+            <h3><font color=#1a237e>Código de vestimenta</font color></h3>
+            <p>Temática: Bosque Encantado<br><br>Vestimenta color verde cemento con plata.<br></p>
+            <img src="vest.jpg" alt="Vestimenta" width="120">
+        </div>
+
+        <!-- Sugerencias de regalos -->
+        <div class="seccion">
+            <img src="reg.jpg" alt="Logotipo" width="85">
+            <h3><font color=#1a237e>Sugerencias de regalos</font color></h3>
+            <p>En vez de un regalo, puede ser efectivo en sobres.</p>
+        </div>
+
+        <!-- Chat -->
+        <div class="seccion">
+            <img src="whats.jpg" alt="Logotipo" width="90">
+            <h3><font color=#1a237e>Confirmar asistencia</font color></h3>
+            <button onclick="4341391223">Confirmar aquí</button>
+        </div>
+
+        <!-- Texto final -->
+        <div class="seccion">
+            <p>ESPERAMOS CONTAR CON SU PRECENCIA.</p>
+            <i>¡Muchas gracias!</i>
+        </div>
+    </div>
+
+    <!-- Script para cuenta regresiva -->
+    <script>
+        function countdown() {
+            const targetDate = new Date("Dec 22, 2025 13:00:00").getTime();
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("countdown").innerHTML =
+                days + "d " + hours + "h " + minutes + "m " + seconds + "s ";
+
+            if (distance < 0) {
+                document.getElementById("countdown").innerHTML = "¡Ya llegó el día!";
+            }
+        }
+        setInterval(countdown, 1000);
+    </script>
+</body>
+</html>
